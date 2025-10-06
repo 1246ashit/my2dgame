@@ -1,0 +1,36 @@
+# =============== #
+# Unity generated #
+# =============== #
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Bb]in/
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# Visual Studio
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.svd
+
+# Crash Reports
+sysinfo.txt
+
+# Asset Store tools
+Assets/AssetStoreTools*
+
+# Auto-generated
+*.apk
+*.aab
+*.unitypackage

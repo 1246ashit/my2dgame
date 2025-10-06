@@ -1,0 +1,24 @@
+# 自動處理行尾
+* text=auto
+
+# JSON 檔固定使用 LF
+*.json text eol=lf
+
+# C#、C++、JavaScript 統一 LF
+*.cs text eol=lf
+*.js text eol=lf
+
+# Unity 常見文字資源統一 LF
+*.cs text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.meta text eol=lf
+*.asset text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.scenetemplate text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.spriteLib text eol=lf
+
