@@ -21,4 +21,5 @@
 *.yaml text eol=lf
 *.yml text eol=lf
 *.spriteLib text eol=lf
+ProjectSettings/ProjectVersion.txt text eol=lf
 

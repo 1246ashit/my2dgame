@@ -34,3 +34,6 @@ Assets/AssetStoreTools*
 *.apk
 *.aab
 *.unitypackage
+
+# 忽略使用者本地設定
+UserSettings/
